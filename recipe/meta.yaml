@@ -1,5 +1,5 @@
 {% set name = "fABBA" %}
-{% set version = "1.5.3" %}
+{% set version = "1.5.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | lower }}-{{ version }}.tar.gz
-  sha256: 3a946bd31a36f354b6f10630c8fe1e079ed5ad1234ae67db14b5e34033bf6dd6
+  sha256: 40b1b79e72d0c3644205bcf0baf99f6d1ca8301ac78ea885d6e97766fe07109f
 
 build:
   number: 0
